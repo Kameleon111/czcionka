@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Tytuł aplikacji -->
+    <TextView
+        android:id="@+id/tvTytul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Właściwości czcionki"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#558B2F"
+        android:padding="4dp" />
+
+    <!-- Informacja o rozmiarze -->
+    <TextView
+        android:id="@+id/tvRozmiar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rozmiar: 10"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="15dp" />
+
+    <!-- Suwak -->
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="40"
+        android:progress="10"
+        android:layout_marginTop="5dp" />
+
+    <!-- Cytat -->
+    <TextView
+        android:id="@+id/tvCytat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dzień dobry"
+        android:textSize="10sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <!-- Przycisk zmiany tekstu -->
+    <Button
+        android:id="@+id/btnZmien"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:text="&gt;&gt;"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#558B2F" />
+
+</LinearLayout>
